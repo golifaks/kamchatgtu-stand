@@ -1,0 +1,50 @@
+.pill {
+  appearance: none;
+  border: none;
+  min-height: 148px;
+  height: 148px;
+  padding: 16px 32px;
+  border-radius: 74px;
+  background: var(--pill-bg);
+  color: var(--pill-text);
+  font-family: 'Inter', sans-serif;
+  font-size: 46px;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  transition: transform 140ms ease, background 160ms ease;
+}
+
+.pill:hover {
+  transform: translateY(-3px);
+  background: #ffffff;
+}
+
+.pill:active {
+  transform: translateY(0);
+}
+
+.pill--modal {
+  background: var(--teal);
+  color: #ffffff;
+  min-height: 136px;
+  height: 136px;
+  font-size: 44px;
+  padding: 20px 68px;
+  border-radius: 68px;
+}
+
+.pill--ghost {
+  background: #ffffff;
+  color: #231F20;
+  border: 3px solid rgba(0, 0, 0, 0.18);
+  min-height: 136px;
+  height: 136px;
+  font-size: 44px;
+  padding: 20px 68px;
+  border-radius: 68px;
+}

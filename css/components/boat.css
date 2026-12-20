@@ -1,0 +1,33 @@
+/* Корабль на главной */
+.boat-home {
+  position: absolute;
+  left: 183px;
+  top: 2107px;
+  width: 349px;
+  height: 412.5px;
+  z-index: 3;
+  pointer-events: none;
+}
+
+.boat-home svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+/* Корабль на доп. страницах */
+.boat-section {
+  position: absolute;
+  left: 183px;
+  top: 1961px;
+  width: 349px;
+  height: 412.5px;
+  z-index: 3;
+  pointer-events: none;
+}
+
+.boat-section svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}

@@ -1,0 +1,45 @@
+.screen--section {
+  background: var(--bg-page);
+}
+
+.section__title {
+  position: absolute;
+  left: 0;
+  width: 2160px;
+  top: 856px;
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+  font-weight: 700;
+  font-size: 96px;
+  line-height: 116px;
+  text-align: center;
+  text-transform: uppercase;
+  color: var(--teal);
+  z-index: 6;
+}
+
+/* Кнопки разделов: 2 колонки по 656px, нечётная последняя встаёт по центру */
+.section__actions {
+  position: absolute;
+  left: 384px;
+  top: 2580px;
+  width: 1392px;
+  display: grid;
+  grid-template-columns: 656px 656px;
+  column-gap: 80px;
+  row-gap: 40px;
+  z-index: 9;
+}
+
+.section__actions .pill {
+  width: 656px;
+  text-transform: none;
+  font-size: 44px;
+  font-weight: 600;
+  line-height: 1.15;
+}
+
+.section__actions .pill:last-child:nth-child(odd) {
+  grid-column: 1 / -1;
+  justify-self: center;
+}

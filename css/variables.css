@@ -1,0 +1,16 @@
+:root {
+  --frame-w: 2160px;
+  --frame-h: 3840px;
+
+  --bg-page: #EFEFEF;
+  --teal: #15859B;
+  --red: #EF4F51;
+  --graphite: #231F20;
+  --grey-mid: #636363;
+  --grey-mountain: #B3B3B3;
+
+  --pill-bg: #EFEFEF;
+  --pill-text: #15859B;
+  --modal-bg: #ffffff;
+  --modal-text: #231F20;
+}

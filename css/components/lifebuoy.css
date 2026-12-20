@@ -1,0 +1,23 @@
+.lifebuoy {
+  position: absolute;
+  left: 1561px;
+  top: 3345px;
+  width: 215px;
+  height: 215px;
+  padding: 0;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  z-index: 10;
+  transition: transform 180ms ease;
+}
+
+.lifebuoy:hover {
+  transform: rotate(18deg) scale(1.04);
+}
+
+.lifebuoy svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}

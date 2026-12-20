@@ -1,0 +1,53 @@
+*,
+*::before,
+*::after { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: #111518;
+  font-family: 'Inter', system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  user-select: none;
+}
+
+.viewport {
+  position: relative;
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #111518;
+}
+
+.stage {
+  position: relative;
+  width: var(--frame-w);
+  height: var(--frame-h);
+  background: var(--bg-page);
+  overflow: hidden;
+  transform-origin: center center;
+}
+
+.screen {
+  position: absolute;
+  inset: 0;
+  display: none;
+  width: 2160px;
+  height: 3840px;
+  background: var(--bg-page);
+  overflow: hidden;
+}
+
+.screen.is-active {
+  display: block;
+}
+
+@keyframes fadeScreen {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}

@@ -1,0 +1,12 @@
+# Системное
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Редакторы
+.vscode/
+.idea/
+
+# Временное
+*.log
+*.tmp

@@ -1,0 +1,47 @@
+/* Чайки на доп. страницах */
+.gulls {
+  position: absolute;
+  inset: 0;
+  width: 2160px;
+  height: 3840px;
+  pointer-events: none;
+  z-index: 5;
+}
+
+.gulls svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+/* Чайки на главной */
+.gulls-home {
+  position: absolute;
+  inset: 0;
+  width: 2160px;
+  height: 3840px;
+  pointer-events: none;
+  z-index: 5;
+}
+
+.gulls-home svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+/* Облака на главной */
+.clouds-home {
+  position: absolute;
+  inset: 0;
+  width: 2160px;
+  height: 3840px;
+  pointer-events: none;
+  z-index: 2;
+}
+
+.clouds-home svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
