@@ -19,9 +19,11 @@
   transition: transform 140ms ease, background 160ms ease;
 }
 
-.pill:hover {
-  transform: translateY(-3px);
-  background: #ffffff;
+@media (hover: hover) {
+  .pill:hover {
+    transform: translateY(-3px);
+    background: #ffffff;
+  }
 }
 
 .pill:active {
