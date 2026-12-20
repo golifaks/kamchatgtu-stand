@@ -23,7 +23,6 @@ export function initScale(stageEl) {
     window.visualViewport.addEventListener("scroll", fit);
   }
 
-  // Реакция на смену масштаба ОС/браузера — без вечного цикла
   function watchResolution() {
     fit();
   }
