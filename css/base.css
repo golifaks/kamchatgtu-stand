@@ -18,19 +18,20 @@ html, body {
   position: relative;
   width: 100vw;
   height: 100vh;
-  display: flex;
-  align-items: center;
-  justify-content: center;
+  overflow: hidden;
   background: #111518;
 }
 
 .stage {
-  position: relative;
+  position: absolute;
+  left: 50%;
+  top: 50%;
   width: var(--frame-w);
   height: var(--frame-h);
   background: var(--bg-page);
   overflow: hidden;
   transform-origin: center center;
+  will-change: transform;
 }
 
 .screen {
